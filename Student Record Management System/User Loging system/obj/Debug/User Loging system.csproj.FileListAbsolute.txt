@@ -1,0 +1,30 @@
+C:\Users\DASUN - PC\Downloads\VS Project\loging\User Loging system\User Loging system\bin\Debug\User Loging system.exe.config
+C:\Users\DASUN - PC\Downloads\VS Project\loging\User Loging system\User Loging system\bin\Debug\User Loging system.exe
+C:\Users\DASUN - PC\Downloads\VS Project\loging\User Loging system\User Loging system\bin\Debug\User Loging system.pdb
+C:\Users\DASUN - PC\Downloads\VS Project\loging\User Loging system\User Loging system\obj\Debug\User Loging system.csproj.AssemblyReference.cache
+C:\Users\DASUN - PC\Downloads\VS Project\loging\User Loging system\User Loging system\obj\Debug\User_Loging_system.Form1.resources
+C:\Users\DASUN - PC\Downloads\VS Project\loging\User Loging system\User Loging system\obj\Debug\User_Loging_system.Properties.Resources.resources
+C:\Users\DASUN - PC\Downloads\VS Project\loging\User Loging system\User Loging system\obj\Debug\User Loging system.csproj.GenerateResource.cache
+C:\Users\DASUN - PC\Downloads\VS Project\loging\User Loging system\User Loging system\obj\Debug\User Loging system.csproj.CoreCompileInputs.cache
+C:\Users\DASUN - PC\Downloads\VS Project\loging\User Loging system\User Loging system\obj\Debug\User Loging system.exe
+C:\Users\DASUN - PC\Downloads\VS Project\loging\User Loging system\User Loging system\obj\Debug\User Loging system.pdb
+C:\Users\DASUN - PC\Downloads\VS Project\loging\User Loging system\User Loging system\obj\Debug\User Loging system.exe.config
+C:\Users\DASUN - PC\Downloads\VS Project\loging\User Loging system\User Loging system\obj\Debug\User_Loging_system.Home_Page.resources
+C:\Users\DASUN - PC\Downloads\VS Project\loging\User Loging system\User Loging system\obj\Debug\User_Loging_system.Registration_Form.resources
+C:\Users\DASUN - PC\Downloads\VS Project\loging\User Loging system\User Loging system\obj\Debug\User_Loging_system.Student_Form.resources
+C:\Users\DASUN - PC\Downloads\VS Project\loging\User Loging system\User Loging system\obj\Debug\User_Loging_system.Admin_Dashborad.resources
+C:\Users\DASUN - PC\Downloads\VS Project\loging\Student Record Management System\User Loging system\bin\Debug\User Loging system.exe.config
+C:\Users\DASUN - PC\Downloads\VS Project\loging\Student Record Management System\User Loging system\bin\Debug\User Loging system.exe
+C:\Users\DASUN - PC\Downloads\VS Project\loging\Student Record Management System\User Loging system\obj\Debug\User Loging system.csproj.AssemblyReference.cache
+C:\Users\DASUN - PC\Downloads\VS Project\loging\Student Record Management System\User Loging system\obj\Debug\User Loging system.exe.config
+C:\Users\DASUN - PC\Downloads\VS Project\loging\Student Record Management System\User Loging system\obj\Debug\User_Loging_system.Student_Form.resources
+C:\Users\DASUN - PC\Downloads\VS Project\loging\Student Record Management System\User Loging system\obj\Debug\User_Loging_system.Admin_Dashboard.resources
+C:\Users\DASUN - PC\Downloads\VS Project\loging\Student Record Management System\User Loging system\obj\Debug\User_Loging_system.Form1.resources
+C:\Users\DASUN - PC\Downloads\VS Project\loging\Student Record Management System\User Loging system\obj\Debug\User_Loging_system.Home_Page.resources
+C:\Users\DASUN - PC\Downloads\VS Project\loging\Student Record Management System\User Loging system\obj\Debug\User_Loging_system.Properties.Resources.resources
+C:\Users\DASUN - PC\Downloads\VS Project\loging\Student Record Management System\User Loging system\obj\Debug\User_Loging_system.Registration_Form.resources
+C:\Users\DASUN - PC\Downloads\VS Project\loging\Student Record Management System\User Loging system\obj\Debug\User Loging system.csproj.GenerateResource.cache
+C:\Users\DASUN - PC\Downloads\VS Project\loging\Student Record Management System\User Loging system\obj\Debug\User Loging system.csproj.CoreCompileInputs.cache
+C:\Users\DASUN - PC\Downloads\VS Project\loging\Student Record Management System\User Loging system\obj\Debug\User Loging system.exe
+C:\Users\DASUN - PC\Downloads\VS Project\loging\Student Record Management System\User Loging system\obj\Debug\User Loging system.pdb
+C:\Users\DASUN - PC\Downloads\VS Project\loging\Student Record Management System\User Loging system\bin\Debug\User Loging system.pdb
